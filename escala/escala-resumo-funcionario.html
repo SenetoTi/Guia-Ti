@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; connect-src https://cdnjs.cloudflare.com;">
+<title>Como conferir se todos têm 2 folgas por semana (Resumo por funcionário) - Guia TI</title>
+<meta name="description" content="Tela que mostra, por pessoa e semana, os dias de folga e se a regra das 2 folgas foi cumprida.">
+<meta name="keywords" content="escala, funcionário, loja, folga, avisos, conferir folgas do funcionário; resumo por funcionário; ver todas as folgas da semana; folga feriado cobriu; atenção na semana; funcionário com uma folga só; resumo mensal de folgas">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><div class="container"><h1>Base de Conhecimento TI</h1></div></header>
+<main class="container">
+<a href="indice.html" class="btn-voltar">← Voltar para o Guia do Escala</a>
+<div class="solucao-content" id="conteudo-pdf">
+<h2>Como conferir se todos têm 2 folgas por semana (Resumo por funcionário)</h2>
+<hr><br>
+<p><a href="indice.html#tag-escala" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">escala</a><a href="indice.html#tag-funcionario" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">funcionário</a><a href="indice.html#tag-loja" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">loja</a><a href="indice.html#tag-folga" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">folga</a><a href="indice.html#tag-avisos" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">avisos</a></p>
+<p><em>Tela que mostra, por pessoa e semana, os dias de folga e se a regra das 2 folgas foi cumprida.</em></p>
+<h3>Quando usar</h3>
+<p>Depois de gerar a escala ou depois de ajustar algo à mão.</p>
+<h3>Passo a passo</h3>
+<ul>
+<li><strong>Passo 1:</strong> Clique em <strong>Resumo por funcionário</strong> (na tela Escala da loja ou no Painel).</li>
+<br><img src="../imagens/escala/resumo.png" alt="Resumo por funcionário" style="display: block; margin: 10px auto; max-width: 100%; height: auto; border: 1px solid #ccc;"><br>
+<li><strong>Passo 2:</strong> No campo <strong>Loja</strong>, escolha uma loja ou <strong>Todas</strong>. Marque <strong>só semanas com atenção</strong> para ver só os problemas e clique em <strong>Ver</strong>.</li>
+<li><strong>Passo 3:</strong> Veja o total no alto: <strong>OK</strong>, <strong>coberta(s) por feriado</strong>, <strong>com ausência</strong> e <strong>com atenção</strong>.</li>
+<li><strong>Passo 4:</strong> Em cada linha, confira <strong>Semana</strong>, <strong>Dias de folga</strong>, <strong>Folgas</strong>, <strong>Feriado</strong>, <strong>Seg–Sex?</strong> e a <strong>Situação</strong>: <strong>OK</strong>, <strong>Feriado cobriu</strong>, <strong>Ausência</strong> ou <strong>ATENÇÃO</strong>.</li>
+<li><strong>Passo 5:</strong> Clique no nome do funcionário para ir à tela de horas dele.</li>
+</ul>
+<h3>O que acontece depois</h3>
+<ul><li>A mesma conferência vai na última aba do Excel da escala (<strong>Resumo por funcionário</strong>).</li></ul>
+<h3>Erros e dúvidas comuns</h3>
+<ul><li>Linhas com <strong>ATENÇÃO</strong> são as que não cumprem a regra de 2 folgas, uma de segunda a sexta. Ajuste na escala da loja.</li></ul>
+<div style="background-color: #fff3cd; padding: 15px; border-left: 5px solid #ffc107; margin-top: 20px;"><strong>Nota:</strong> Esta tela confere folgas, não horas. Para horas, use a tela de conferir horas.</div>
+<h3>Veja também</h3><ul>
+<li><a href="escala-conferir-horas.html">Como conferir as horas do funcionário</a></li>
+<li><a href="escala-manual-trocar-folga.html">Como trocar o dia da folga de um funcionário (a loja pediu)</a></li>
+</ul>
+</div>
+<button id="btn-gerar-pdf" class="btn-pdf">Exportar para PDF</button>
+</main>
+<footer><div class="container"><p style="text-align: center; color: #ddd;">Dúvida persistiu? Entre em contato no Grupo do TI</p></div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" integrity="sha512-GsLlZN/3F2ErC5ifS5QtgpiJtWd43JWSuIgh7mbzZ8zBps+dvLusV+eNQATqgA/HdeKFVgA5v3S/cIrLF7QnIg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="../JS/exportar-pdf.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; connect-src https://cdnjs.cloudflare.com;">
+<title>Como gerar (ou gerar de novo) a escala de uma loja só - Guia TI</title>
+<meta name="description" content="Gerar a escala de apenas uma loja e o que fazer quando ela aparece como desatualizada.">
+<meta name="keywords" content="escala, loja, mês, ajuste manual, gerar escala de uma loja; gerar de novo uma loja; escala desatualizada; refazer escala da loja; atualizar escala depois de mudar funcionário; botão gerar escala">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><div class="container"><h1>Base de Conhecimento TI</h1></div></header>
+<main class="container">
+<a href="indice.html" class="btn-voltar">← Voltar para o Guia do Escala</a>
+<div class="solucao-content" id="conteudo-pdf">
+<h2>Como gerar (ou gerar de novo) a escala de uma loja só</h2>
+<hr><br>
+<p><a href="indice.html#tag-escala" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">escala</a><a href="indice.html#tag-loja" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">loja</a><a href="indice.html#tag-mes" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">mês</a><a href="indice.html#tag-ajuste-manual" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">ajuste manual</a></p>
+<p><em>Gerar a escala de apenas uma loja e o que fazer quando ela aparece como desatualizada.</em></p>
+<h3>Quando usar</h3>
+<p>Depois de mudar o cadastro daquela loja (funcionário novo, inativado, horário, férias) ou quando a loja aparece como desatualizada.</p>
+<h3>Passo a passo</h3>
+<ul>
+<li><strong>Passo 1:</strong> No menu, clique em <strong>Escala da loja</strong> e escolha a loja no campo <strong>Loja</strong>.</li>
+<li><strong>Passo 2:</strong> Clique em <strong>Gerar escala</strong> (se ainda não existe) ou <strong>Gerar de novo</strong> (se já existe).</li>
+<br><img src="../imagens/escala/escala-botoes.png" alt="Botões da tela Escala da loja" style="display: block; margin: 10px auto; max-width: 100%; height: auto; border: 1px solid #ccc;"><br>
+<li><strong>Passo 3:</strong> Antes de clicar, decida a caixa <strong>manter ajustes manuais</strong> (à direita): marcada preserva o que foi mudado à mão; desmarcada volta tudo ao automático.</li>
+<li><strong>Passo 4:</strong> Se aparecer o quadro <strong>escala desatualizada</strong>, clique em <strong>Gerar de novo</strong> para aplicar a mudança.</li>
+</ul>
+<h3>O que acontece depois</h3>
+<ul><li>Sob o quadro de avisos aparece "Gerada em ..." e, se houve ajuste manual, "último ajuste manual ...".</li></ul>
+<h3>Veja também</h3><ul>
+<li><a href="escala-gerar-todas.html">Como gerar a escala de todas as lojas</a></li>
+<li><a href="escala-ler-grade.html">Como ler a escala da loja (T, F, FER, FE e AT)</a></li>
+<li><a href="escala-manual-manter-desfazer.html">Ajustes manuais: como manter ou desfazer ao gerar de novo</a></li>
+</ul>
+</div>
+<button id="btn-gerar-pdf" class="btn-pdf">Exportar para PDF</button>
+</main>
+<footer><div class="container"><p style="text-align: center; color: #ddd;">Dúvida persistiu? Entre em contato no Grupo do TI</p></div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" integrity="sha512-GsLlZN/3F2ErC5ifS5QtgpiJtWd43JWSuIgh7mbzZ8zBps+dvLusV+eNQATqgA/HdeKFVgA5v3S/cIrLF7QnIg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="../JS/exportar-pdf.js"></script>
+</body>
+</html>

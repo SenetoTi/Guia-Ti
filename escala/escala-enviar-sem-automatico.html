@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; connect-src https://cdnjs.cloudflare.com;">
+<title>Como enviar à mão quando o envio automático não funciona (rascunhos e pacote) - Guia TI</title>
+<meta name="description" content="Plano B de envio: rascunhos de e-mail (.eml), pacote de arquivos e marcar como enviado.">
+<meta name="keywords" content="escala, e-mail, envio, PDF, Excel, loja, enviar escala sem o envio automático; baixar rascunho de e-mail; arquivo eml; abrir outlook com a escala; baixar pacote da loja; marcar como enviado; mandar pelo meu e-mail; smtp não funciona">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><div class="container"><h1>Base de Conhecimento TI</h1></div></header>
+<main class="container">
+<a href="indice.html" class="btn-voltar">← Voltar para o Guia do Escala</a>
+<div class="solucao-content" id="conteudo-pdf">
+<h2>Como enviar à mão quando o envio automático não funciona (rascunhos e pacote)</h2>
+<hr><br>
+<p><a href="indice.html#tag-escala" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">escala</a><a href="indice.html#tag-e-mail" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">e-mail</a><a href="indice.html#tag-envio" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">envio</a><a href="indice.html#tag-pdf" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">PDF</a><a href="indice.html#tag-excel" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">Excel</a><a href="indice.html#tag-loja" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">loja</a></p>
+<p><em>Plano B de envio: rascunhos de e-mail (.eml), pacote de arquivos e marcar como enviado.</em></p>
+<h3>Quando usar</h3>
+<p>O envio automático não está configurado ou falhou e você precisa mandar a escala pelo seu e-mail.</p>
+<h3>Passo a passo</h3>
+<ul>
+<li><strong>Passo 1:</strong> Em <strong>Enviar às filiais</strong>, marque as lojas e abra <strong>Outras opções</strong>.</li>
+<br><img src="../imagens/escala/enviar-outras.png" alt="Outras opções de envio" style="display: block; margin: 10px auto; max-width: 100%; height: auto; border: 1px solid #ccc;"><br>
+<li><strong>Passo 2:</strong> Clique em <strong>Baixar rascunhos de e-mail</strong>. Vem um arquivo .eml por loja, com Para, assunto, texto e anexos. Dê duplo clique (Outlook), confira e envie.</li>
+<li><strong>Passo 3:</strong> Ou clique em <strong>Baixar pacote das lojas marcadas</strong> para baixar os arquivos (PDF e Excel) e anexe no seu e-mail.</li>
+<li><strong>Passo 4:</strong> Para uma loja só, clique em <strong>Mais</strong> na linha dela e use <strong>Abrir e-mail</strong> (abre o Gmail ou o Outlook preenchido, mas <strong>sem anexos</strong>), <strong>Pacote</strong> (baixa os arquivos) ou <strong>Marcar como enviado</strong>.</li>
+<br><img src="../imagens/escala/enviar-mais.png" alt="Menu Mais na linha da loja" style="display: block; margin: 10px auto; max-width: 100%; height: auto; border: 1px solid #ccc;"><br>
+<li><strong>Passo 5:</strong> Depois de mandar por fora, clique em <strong>Marcar como enviado</strong> para a tela refletir.</li>
+<li><strong>Passo 6:</strong> Se você corrigiu e-mails de lojas na tela, clique em <strong>Guardar e-mails preenchidos</strong>.</li>
+</ul>
+<h3>O que acontece depois</h3>
+<ul><li>A loja fica marcada como enviada e a tela mostra a data.</li></ul>
+<h3>Erros e dúvidas comuns</h3>
+<ul><li>"Abrir e-mail" não anexa arquivos. Baixe o <strong>Pacote</strong> da loja e arraste os arquivos para o e-mail.</li></ul>
+<h3>Veja também</h3><ul>
+<li><a href="escala-enviar-lojas.html">Como enviar a escala por e-mail para as lojas</a></li>
+<li><a href="escala-baixar-pdf.html">Como baixar o PDF da escala para a loja</a></li>
+</ul>
+</div>
+<button id="btn-gerar-pdf" class="btn-pdf">Exportar para PDF</button>
+</main>
+<footer><div class="container"><p style="text-align: center; color: #ddd;">Dúvida persistiu? Entre em contato no Grupo do TI</p></div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" integrity="sha512-GsLlZN/3F2ErC5ifS5QtgpiJtWd43JWSuIgh7mbzZ8zBps+dvLusV+eNQATqgA/HdeKFVgA5v3S/cIrLF7QnIg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="../JS/exportar-pdf.js"></script>
+</body>
+</html>

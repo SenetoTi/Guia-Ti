@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; connect-src https://cdnjs.cloudflare.com;">
+<title>Como conferir as horas do funcionário - Guia TI</title>
+<meta name="description" content="Como ver, semana a semana, as horas de uma pessoa e entender os avisos de abaixo ou acima de 42h.">
+<meta name="keywords" content="escala, horas, funcionário, loja, 42 horas, conferir horas do funcionário; quantas horas ele trabalhou; horas semanais; 42 horas; semana abaixo de 42h; semana acima de 42h; horas por semana; conferir carga horária; média do mês; horas extras">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><div class="container"><h1>Base de Conhecimento TI</h1></div></header>
+<main class="container">
+<a href="indice.html" class="btn-voltar">← Voltar para o Guia do Escala</a>
+<div class="solucao-content" id="conteudo-pdf">
+<h2>Como conferir as horas do funcionário</h2>
+<hr><br>
+<p><a href="indice.html#tag-escala" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">escala</a><a href="indice.html#tag-horas" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">horas</a><a href="indice.html#tag-funcionario" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">funcionário</a><a href="indice.html#tag-loja" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">loja</a><a href="indice.html#tag-42-horas" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">42 horas</a></p>
+<p><em>Como ver, semana a semana, as horas de uma pessoa e entender os avisos de abaixo ou acima de 42h.</em></p>
+<h3>Quando usar</h3>
+<p>Para saber se o funcionário fechou as 42h semanais ou para explicar por que uma semana ficou abaixo ou acima.</p>
+<h3>Passo a passo</h3>
+<ul>
+<li><strong>Passo 1:</strong> Abra <strong>Escala da loja</strong>, escolha a loja e clique no <strong>nome do funcionário</strong> (ou clique no nome na tela de Resumo por funcionário).</li>
+<li><strong>Passo 2:</strong> No alto veja o nome, a loja, o regime (rotativo ou fixo) e o <strong>horário cadastrado</strong>.</li>
+<br><img src="../imagens/escala/horas.png" alt="Tela de conferir horas" style="display: block; margin: 10px auto; max-width: 100%; height: auto; border: 1px solid #ccc;"><br>
+<li><strong>Passo 3:</strong> Na tabela, cada linha é uma semana (segunda a domingo) com as horas de cada dia, o <strong>Total</strong>, a <strong>Diferença</strong> para a jornada de referência e a <strong>Situação</strong>.</li>
+<li><strong>Passo 4:</strong> Leia a <strong>Situação</strong>: <strong>dentro da jornada</strong>, <strong>acima de 42h</strong>, <strong>abaixo de 42h</strong>, ou os motivos que não contam: semana com feriado, trabalhou domingo, férias ou atestado, falta horário para algum dia.</li>
+<li><strong>Passo 5:</strong> Abaixo da tabela veja a <strong>Média do mês</strong> e os dias com mais de 10 horas.</li>
+<li><strong>Passo 6:</strong> Para corrigir um horário errado, clique em <strong>Editar horário do funcionário</strong>. Para voltar à escala, clique em <strong>Ver na escala da loja</strong>.</li>
+</ul>
+<h3>O que acontece depois</h3>
+<ul><li>Semana com feriado, domingo trabalhado, férias ou atestado fica fora da conta (mostra o motivo).</li></ul>
+<h3>Erros e dúvidas comuns</h3>
+<ul><li>"falta horário para algum dia (ex.: sábado)": cadastre o horário que falta no funcionário.</li><li>Funcionário <strong>fixo</strong> ou com <strong>horário atípico</strong> pode aparecer "abaixo, mas não avisa".</li></ul>
+<h3>Veja também</h3><ul>
+<li><a href="escala-horario-atipico.html">Como marcar ou desmarcar horário atípico de um funcionário</a></li>
+<li><a href="escala-funcionario-editar-horario.html">Como mudar o horário de um funcionário</a></li>
+<li><a href="escala-resumo-funcionario.html">Como conferir se todos têm 2 folgas por semana (Resumo por funcionário)</a></li>
+</ul>
+</div>
+<button id="btn-gerar-pdf" class="btn-pdf">Exportar para PDF</button>
+</main>
+<footer><div class="container"><p style="text-align: center; color: #ddd;">Dúvida persistiu? Entre em contato no Grupo do TI</p></div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" integrity="sha512-GsLlZN/3F2ErC5ifS5QtgpiJtWd43JWSuIgh7mbzZ8zBps+dvLusV+eNQATqgA/HdeKFVgA5v3S/cIrLF7QnIg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="../JS/exportar-pdf.js"></script>
+</body>
+</html>

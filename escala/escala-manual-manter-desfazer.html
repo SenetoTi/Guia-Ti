@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; connect-src https://cdnjs.cloudflare.com;">
+<title>Ajustes manuais: como manter ou desfazer ao gerar de novo - Guia TI</title>
+<meta name="description" content="Como os ajustes feitos à mão resistem ao Gerar de novo e como voltar uma célula ao automático.">
+<meta name="keywords" content="escala, ajuste manual, mês, loja, perdi o ajuste manual; gerar de novo apaga o que mudei; manter ajustes manuais; desfazer ajuste manual; voltar a escala ao automático; contorno azul; quadrado na célula">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><div class="container"><h1>Base de Conhecimento TI</h1></div></header>
+<main class="container">
+<a href="indice.html" class="btn-voltar">← Voltar para o Guia do Escala</a>
+<div class="solucao-content" id="conteudo-pdf">
+<h2>Ajustes manuais: como manter ou desfazer ao gerar de novo</h2>
+<hr><br>
+<p><a href="indice.html#tag-escala" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">escala</a><a href="indice.html#tag-ajuste-manual" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">ajuste manual</a><a href="indice.html#tag-mes" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">mês</a><a href="indice.html#tag-loja" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">loja</a></p>
+<p><em>Como os ajustes feitos à mão resistem ao Gerar de novo e como voltar uma célula ao automático.</em></p>
+<h3>Quando usar</h3>
+<p>Antes de clicar em <strong>Gerar de novo</strong>, ou quando quiser desfazer o que foi mudado na mão.</p>
+<h3>Passo a passo</h3>
+<ul>
+<li><strong>Passo 1:</strong> Olhe a escala da loja: células com <strong>contorno</strong> são ajustes manuais.</li>
+<li><strong>Passo 2:</strong> Para <strong>manter</strong> os ajustes ao gerar de novo, deixe marcada a caixa <strong>manter ajustes manuais</strong> (ao lado do botão Gerar) e clique em <strong>Gerar de novo</strong>.</li>
+<br><img src="../imagens/escala/escala-botoes.png" alt="Caixa manter ajustes manuais" style="display: block; margin: 10px auto; max-width: 100%; height: auto; border: 1px solid #ccc;"><br>
+<li><strong>Passo 3:</strong> Para <strong>desfazer todos</strong> os ajustes da loja, <strong>desmarque</strong> a caixa <strong>manter ajustes manuais</strong> e clique em <strong>Gerar de novo</strong>. A loja volta ao automático.</li>
+<li><strong>Passo 4:</strong> Para desfazer só <strong>uma célula</strong>, clique nela até voltar ao valor desejado (T, F, FE, AT) ou use o gerar de novo sem manter.</li>
+</ul>
+<h3>O que acontece depois</h3>
+<ul><li>Os ajustes mantidos continuam passando pelas mesmas regras e geram avisos se quebrarem alguma.</li></ul>
+<h3>Erros e dúvidas comuns</h3>
+<ul><li>Ajuste de férias feito na célula vence o período de <strong>Férias e ausências</strong>, se você mantiver os ajustes.</li></ul>
+<div style="background-color: #fff3cd; padding: 15px; border-left: 5px solid #ffc107; margin-top: 20px;"><strong>Nota:</strong> Pelo Painel, <strong>Gerar escala de todas as lojas</strong> também tem a caixa <strong>manter ajustes manuais</strong>.</div>
+<h3>Veja também</h3><ul>
+<li><a href="escala-gerar-loja.html">Como gerar (ou gerar de novo) a escala de uma loja só</a></li>
+<li><a href="escala-gerar-todas.html">Como gerar a escala de todas as lojas</a></li>
+<li><a href="escala-manual-trocar-folga.html">Como trocar o dia da folga de um funcionário (a loja pediu)</a></li>
+</ul>
+</div>
+<button id="btn-gerar-pdf" class="btn-pdf">Exportar para PDF</button>
+</main>
+<footer><div class="container"><p style="text-align: center; color: #ddd;">Dúvida persistiu? Entre em contato no Grupo do TI</p></div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" integrity="sha512-GsLlZN/3F2ErC5ifS5QtgpiJtWd43JWSuIgh7mbzZ8zBps+dvLusV+eNQATqgA/HdeKFVgA5v3S/cIrLF7QnIg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="../JS/exportar-pdf.js"></script>
+</body>
+</html>
