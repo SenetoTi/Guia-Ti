@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; connect-src https://cdnjs.cloudflare.com;">
+<title>Problemas comuns no Escala e o que fazer - Guia TI</title>
+<meta name="description" content="Lista rápida dos problemas que mais aparecem e a ação para cada um.">
+<meta name="keywords" content="escala, avisos, e-mail, mês, loja, configuração, escala não mudou; não aparece a escala; escala desatualizada; sem escala gerada; erro ao baixar pdf; fica de fora no envio; smtp não configurado; mudei e nada aconteceu; gerar de novo; feriado sem decisão">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><div class="container"><h1>Base de Conhecimento TI</h1></div></header>
+<main class="container">
+<a href="indice.html" class="btn-voltar">← Voltar para o Guia do Escala</a>
+<div class="solucao-content" id="conteudo-pdf">
+<h2>Problemas comuns no Escala e o que fazer</h2>
+<hr><br>
+<p><a href="indice.html#tag-escala" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">escala</a><a href="indice.html#tag-avisos" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">avisos</a><a href="indice.html#tag-e-mail" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">e-mail</a><a href="indice.html#tag-mes" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">mês</a><a href="indice.html#tag-loja" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">loja</a><a href="indice.html#tag-configuracao" style="display:inline-block;background:#e8eefc;color:#1d3f91;border-radius:12px;padding:2px 10px;margin:0 6px 6px 0;font-size:13px;text-decoration:none">configuração</a></p>
+<p><em>Lista rápida dos problemas que mais aparecem e a ação para cada um.</em></p>
+<h3>Passo a passo</h3>
+<ul>
+<li><strong>Passo 1:</strong> <strong>Mudei um cadastro, feriado, horário ou intercorrência e a escala não mudou.</strong> Gere a escala da loja de novo (ou use <strong>Gerar escala de todas as lojas</strong> no Painel).</li>
+<li><strong>Passo 2:</strong> <strong>Aparece "escala desatualizada".</strong> Algo mudou depois de gerar. Clique em <strong>Gerar de novo</strong>.</li>
+<li><strong>Passo 3:</strong> <strong>Aparece "Cadastre ao menos uma loja primeiro".</strong> Não há lojas cadastradas: veja o artigo de cadastro de loja.</li>
+<li><strong>Passo 4:</strong> <strong>"A escala deste mês ainda não foi gerada".</strong> Gere a escala da loja.</li>
+<li><strong>Passo 5:</strong> <strong>Baixei o PDF e faltaram lojas.</strong> Aparece a mensagem "Sem escala gerada, ficaram de fora: ...". Gere essas lojas.</li>
+<li><strong>Passo 6:</strong> <strong>No envio aparece "SMTP não configurado".</strong> A configuração do e-mail da empresa ainda não foi feita no computador do TI. Avise o TI.</li>
+<li><strong>Passo 7:</strong> <strong>Aparece "Feriado ... sem decisão".</strong> Decida abre ou fecha em <strong>Feriados</strong>, salve e gere de novo.</li>
+<li><strong>Passo 8:</strong> <strong>Mudei a escala depois de enviar.</strong> Reenvie a loja (veja o artigo de reenvio).</li>
+<li><strong>Passo 9:</strong> <strong>Preciso de outro mês.</strong> Use as setas do mês ou <strong>Ir para outro mês</strong>.</li>
+</ul>
+<h3>Veja também</h3><ul>
+<li><a href="escala-gerar-loja.html">Como gerar (ou gerar de novo) a escala de uma loja só</a></li>
+<li><a href="escala-enviar-reenviar.html">Como reenviar a escala corrigida ou as que falharam</a></li>
+<li><a href="escala-feriado-decidir.html">Como decidir se cada loja abre ou fecha no feriado</a></li>
+<li><a href="escala-avisos-e-erros.html">O que significam os avisos e erros da escala</a></li>
+</ul>
+</div>
+<button id="btn-gerar-pdf" class="btn-pdf">Exportar para PDF</button>
+</main>
+<footer><div class="container"><p style="text-align: center; color: #ddd;">Dúvida persistiu? Entre em contato no Grupo do TI</p></div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" integrity="sha512-GsLlZN/3F2ErC5ifS5QtgpiJtWd43JWSuIgh7mbzZ8zBps+dvLusV+eNQATqgA/HdeKFVgA5v3S/cIrLF7QnIg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="../JS/exportar-pdf.js"></script>
+</body>
+</html>
